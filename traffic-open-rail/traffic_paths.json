@@ -3,18 +3,18 @@
     "path": "/CMCC-TAO/open-rail",
     "title": "Overview",
     "count": 67,
-    "uniques": 34
+    "uniques": 36
   },
   {
     "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
     "title": "/blob/main/README.zh-CN.md",
-    "count": 23,
-    "uniques": 17
+    "count": 19,
+    "uniques": 16
   },
   {
     "path": "/CMCC-TAO/open-rail/graphs/traffic",
     "title": "/graphs/traffic",
-    "count": 19,
+    "count": 17,
     "uniques": 1
   },
   {
@@ -24,28 +24,22 @@
     "uniques": 3
   },
   {
-    "path": "/CMCC-TAO/open-rail/issues",
-    "title": "/issues",
-    "count": 5,
-    "uniques": 5
-  },
-  {
     "path": "/CMCC-TAO/open-rail/tree/main/server/models/openpi",
     "title": "/tree/main/server/models/openpi",
     "count": 5,
     "uniques": 1
   },
   {
+    "path": "/CMCC-TAO/open-rail/issues",
+    "title": "/issues",
+    "count": 4,
+    "uniques": 4
+  },
+  {
     "path": "/CMCC-TAO/open-rail/blob/main/docs-cn-backup/add-new-robot.zh-CN.md",
     "title": "/blob/main/docs-cn-backup/add-new-robot.zh-CN.md",
     "count": 3,
     "uniques": 3
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/pulse",
-    "title": "/pulse",
-    "count": 3,
-    "uniques": 1
   },
   {
     "path": "/CMCC-TAO/open-rail/tree/main/server",
@@ -56,6 +50,12 @@
   {
     "path": "/CMCC-TAO/open-rail/blob/main/docs-cn-backup/web-console.zh-CN.md",
     "title": "/blob/main/docs-cn-backup/web-console.zh-CN.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/issues/3",
+    "title": "/issues/3",
     "count": 2,
     "uniques": 2
   }
