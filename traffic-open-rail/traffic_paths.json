@@ -2,26 +2,20 @@
   {
     "path": "/CMCC-TAO/open-rail",
     "title": "Overview",
-    "count": 66,
-    "uniques": 35
+    "count": 65,
+    "uniques": 37
   },
   {
     "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
     "title": "/blob/main/README.zh-CN.md",
-    "count": 19,
-    "uniques": 14
+    "count": 21,
+    "uniques": 15
   },
   {
     "path": "/CMCC-TAO/open-rail/graphs/traffic",
     "title": "/graphs/traffic",
-    "count": 16,
+    "count": 12,
     "uniques": 1
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main",
-    "title": "/tree/main",
-    "count": 5,
-    "uniques": 3
   },
   {
     "path": "/CMCC-TAO/open-rail/tree/main/server/models/openpi",
@@ -44,6 +38,12 @@
   {
     "path": "/CMCC-TAO/open-rail/blob/main/docs-cn-backup/add-new-robot.zh-CN.md",
     "title": "/blob/main/docs-cn-backup/add-new-robot.zh-CN.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main",
+    "title": "/tree/main",
     "count": 3,
     "uniques": 3
   },
