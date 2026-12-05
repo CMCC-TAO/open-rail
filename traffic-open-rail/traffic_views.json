@@ -368,14 +368,14 @@
       "uniques": 4
     },
     {
-      "timestamp": "2026-11-20T00:00:00Z",
-      "count": 10,
-      "uniques": 6
-    },
-    {
       "timestamp": "2026-11-21T00:00:00Z",
       "count": 5,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-11-20T00:00:00Z",
+      "count": 10,
+      "uniques": 6
     },
     {
       "timestamp": "2026-11-22T00:00:00Z",
