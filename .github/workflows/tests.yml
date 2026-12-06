@@ -1,0 +1,33 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      # The suite runs fully offline. Three modules are excluded because they
+      # depend on vendor robot SDKs, simulation backends (RoboCasa / RobotWin)
+      # or a repo-local conf/default_conf.yaml that is not committed.
+      - name: Run tests
+        run: |
+          pytest test/ -q \
+            --ignore=test/test_ti5_end_effector_body.py \
+            --ignore=test/test_ti5_end_effector_config.py \
+            --ignore=test/test_simulation_embodiments.py
