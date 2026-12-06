@@ -2,8 +2,8 @@
   {
     "path": "/CMCC-TAO/open-rail",
     "title": "Overview",
-    "count": 70,
-    "uniques": 38
+    "count": 68,
+    "uniques": 34
   },
   {
     "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
@@ -20,8 +20,14 @@
   {
     "path": "/CMCC-TAO/open-rail/issues",
     "title": "/issues",
-    "count": 7,
-    "uniques": 6
+    "count": 6,
+    "uniques": 5
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main",
+    "title": "/tree/main",
+    "count": 5,
+    "uniques": 3
   },
   {
     "path": "/CMCC-TAO/open-rail/tree/main/server/models/openpi",
@@ -42,20 +48,14 @@
     "uniques": 3
   },
   {
-    "path": "/CMCC-TAO/open-rail/issues/3",
-    "title": "/issues/3",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main",
-    "title": "/tree/main",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/CMCC-TAO/open-rail/tree/main/docs",
     "title": "/tree/main/docs",
+    "count": 3,
+    "uniques": 2
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main/server/models",
+    "title": "/tree/main/server/models",
     "count": 3,
     "uniques": 2
   }
