@@ -97,7 +97,7 @@ class ModelVLA:
         elif self.config["policy_class"] == "Diffusion":
             cfg = OmegaConf.load("./detr/models/diffusion/diffusion.yaml")
             self.policy = DPolicy(cfg)
-        loading_status = self.policy.load_state_dict(torch.load(ckpt_path))
+        loading_status = self.policy.load_state_dict(torch.load(ckpt_path, weights_only=True))
         self.policy.cuda()
         self.policy.eval()
         print(f'Loaded model: {ckpt_path}')
