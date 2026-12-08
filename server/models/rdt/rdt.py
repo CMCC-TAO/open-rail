@@ -64,7 +64,7 @@ class ModelVLA:
                 PImage.fromarray(arr) if arr is not None else None
                 for arr in visual_obs
             ],
-            text_embeds=torch.load(self.lang_embd_path)["embeddings"]
+            text_embeds=torch.load(self.lang_embd_path, weights_only=True)["embeddings"]
         )[0].cpu().numpy()  # (chunk_size, 7+1+7+1)
 
         predicted_action = np.concatenate(
