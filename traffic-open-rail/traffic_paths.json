@@ -2,32 +2,44 @@
   {
     "path": "/CMCC-TAO/open-rail",
     "title": "Overview",
-    "count": 77,
-    "uniques": 35
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
-    "title": "/blob/main/README.zh-CN.md",
-    "count": 22,
-    "uniques": 17
+    "count": 74,
+    "uniques": 34
   },
   {
     "path": "/CMCC-TAO/open-rail/issues",
     "title": "/issues",
-    "count": 19,
+    "count": 21,
     "uniques": 11
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
+    "title": "/blob/main/README.zh-CN.md",
+    "count": 17,
+    "uniques": 14
   },
   {
     "path": "/CMCC-TAO/open-rail/graphs/traffic",
     "title": "/graphs/traffic",
-    "count": 15,
+    "count": 17,
     "uniques": 1
   },
   {
     "path": "/CMCC-TAO/open-rail/issues/5",
     "title": "/issues/5",
-    "count": 12,
-    "uniques": 6
+    "count": 15,
+    "uniques": 7
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/pull/6",
+    "title": "/pull/6",
+    "count": 10,
+    "uniques": 4
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/pulls",
+    "title": "/pulls",
+    "count": 10,
+    "uniques": 4
   },
   {
     "path": "/CMCC-TAO/open-rail/tree/main",
@@ -36,27 +48,15 @@
     "uniques": 6
   },
   {
-    "path": "/CMCC-TAO/open-rail/pulls",
-    "title": "/pulls",
-    "count": 6,
-    "uniques": 4
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main/server/models/openpi",
-    "title": "/tree/main/server/models/openpi",
-    "count": 5,
-    "uniques": 1
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/pull/6",
-    "title": "/pull/6",
-    "count": 4,
-    "uniques": 3
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/blob/main/docs-cn-backup/add-new-robot.zh-CN.md",
-    "title": "/blob/main/docs-cn-backup/add-new-robot.zh-CN.md",
+    "path": "/CMCC-TAO/open-rail/blob/main/docs-cn-backup/getting-started.zh-CN.md",
+    "title": "/blob/main/docs-cn-backup/getting-started.zh-CN.md",
     "count": 3,
     "uniques": 3
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main/server",
+    "title": "/tree/main/server",
+    "count": 3,
+    "uniques": 2
   }
 ]
