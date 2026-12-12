@@ -2,8 +2,14 @@
   {
     "path": "/CMCC-TAO/open-rail",
     "title": "Overview",
-    "count": 71,
-    "uniques": 34
+    "count": 72,
+    "uniques": 33
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
+    "title": "/blob/main/README.zh-CN.md",
+    "count": 19,
+    "uniques": 13
   },
   {
     "path": "/CMCC-TAO/open-rail/issues",
@@ -14,14 +20,8 @@
   {
     "path": "/CMCC-TAO/open-rail/graphs/traffic",
     "title": "/graphs/traffic",
-    "count": 17,
-    "uniques": 1
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
-    "title": "/blob/main/README.zh-CN.md",
     "count": 16,
-    "uniques": 13
+    "uniques": 1
   },
   {
     "path": "/CMCC-TAO/open-rail/issues/5",
@@ -30,33 +30,33 @@
     "uniques": 7
   },
   {
+    "path": "/CMCC-TAO/open-rail/pulls",
+    "title": "/pulls",
+    "count": 11,
+    "uniques": 5
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main",
+    "title": "/tree/main",
+    "count": 10,
+    "uniques": 6
+  },
+  {
     "path": "/CMCC-TAO/open-rail/pull/6",
     "title": "/pull/6",
     "count": 10,
     "uniques": 4
   },
   {
-    "path": "/CMCC-TAO/open-rail/pulls",
-    "title": "/pulls",
-    "count": 10,
-    "uniques": 4
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main",
-    "title": "/tree/main",
-    "count": 7,
-    "uniques": 6
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/blob/main/docs-cn-backup/getting-started.zh-CN.md",
-    "title": "/blob/main/docs-cn-backup/getting-started.zh-CN.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/CMCC-TAO/open-rail/actions",
     "title": "/actions",
-    "count": 3,
-    "uniques": 1
+    "count": 4,
+    "uniques": 2
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main/client",
+    "title": "/tree/main/client",
+    "count": 4,
+    "uniques": 2
   }
 ]
