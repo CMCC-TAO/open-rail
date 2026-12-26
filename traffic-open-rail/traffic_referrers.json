@@ -1,22 +1,17 @@
 [
   {
+    "referrer": "Bing",
+    "count": 10,
+    "uniques": 6
+  },
+  {
     "referrer": "cmcc-tao.github.io",
-    "count": 9,
+    "count": 8,
     "uniques": 6
   },
   {
     "referrer": "github.com",
-    "count": 9,
-    "uniques": 6
-  },
-  {
-    "referrer": "Bing",
-    "count": 9,
+    "count": 8,
     "uniques": 5
-  },
-  {
-    "referrer": "Google",
-    "count": 1,
-    "uniques": 1
   }
 ]
