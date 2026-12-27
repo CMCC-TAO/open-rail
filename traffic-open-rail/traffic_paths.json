@@ -2,42 +2,24 @@
   {
     "path": "/CMCC-TAO/open-rail",
     "title": "Overview",
-    "count": 62,
-    "uniques": 38
+    "count": 59,
+    "uniques": 33
   },
   {
     "path": "/CMCC-TAO/open-rail/blob/main/README.zh-CN.md",
     "title": "/blob/main/README.zh-CN.md",
-    "count": 23,
+    "count": 24,
     "uniques": 14
   },
   {
     "path": "/CMCC-TAO/open-rail/graphs/traffic",
     "title": "/graphs/traffic",
-    "count": 21,
+    "count": 22,
     "uniques": 1
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main/client/core",
-    "title": "/tree/main/client/core",
-    "count": 4,
-    "uniques": 1
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main",
-    "title": "/tree/main",
-    "count": 3,
-    "uniques": 3
   },
   {
     "path": "/CMCC-TAO/open-rail/commit/6ab71e03e3e7093163ce6115264647237b0b9332",
     "title": "/commit/6ab71e03e3e7093163ce6115264647237b0b9332",
-    "count": 3,
-    "uniques": 2
-  },
-  {
-    "path": "/CMCC-TAO/open-rail/tree/main/client",
-    "title": "/tree/main/client",
     "count": 3,
     "uniques": 2
   },
@@ -58,5 +40,23 @@
     "title": "/blob/main/docs/architecture.md",
     "count": 2,
     "uniques": 2
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main",
+    "title": "/tree/main",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/CMCC-TAO/open-rail/tree/main/client/core",
+    "title": "/tree/main/client/core",
+    "count": 2,
+    "uniques": 1
   }
 ]
