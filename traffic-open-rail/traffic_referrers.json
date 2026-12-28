@@ -1,8 +1,8 @@
 [
   {
     "referrer": "Bing",
-    "count": 10,
-    "uniques": 6
+    "count": 11,
+    "uniques": 7
   },
   {
     "referrer": "github.com",
@@ -11,7 +11,7 @@
   },
   {
     "referrer": "cmcc-tao.github.io",
-    "count": 7,
-    "uniques": 6
+    "count": 5,
+    "uniques": 5
   }
 ]
